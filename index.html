@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suporte Técnico e Manutenção de PCs — Boquim, SE</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a31;
+      --text: #eef2ff;
+      --muted: #b6c2e2;
+      --accent: #38bdf8;
+      --accent-ink: #06121f;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(11, 16, 32, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 700; letter-spacing: 0.3px; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 64px 0 44px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 16px; }
+    .hero p { color: var(--muted); max-width: 660px; font-size: 1.05rem; margin-bottom: 26px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+    section { padding: 40px 0; }
+    h2 { font-size: 1.5rem; margin-bottom: 18px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--muted); margin-top: 8px; font-size: 0.95rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Cauã Tupinambá • Suporte TI</div>
+      <nav class="nav-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">Boquim, SE • Atendimento local</span>
+      <h1>Manutenção, instalação e suporte técnico para PCs e notebooks</h1>
+      <p>
+        Atendimento direto e sem enrolação para moradores, estudantes e comércios de Boquim.
+        Formação técnica em Informática pelo Centro de Excelência Maria Fontes de Faria.
+      </p>
+      <a class="btn" href="https://wa.me/5579999999999?text=Ol%C3%A1%20Cau%C3%A3%2C%20preciso%20de%20um%20or%C3%A7amento%20de%20suporte%20t%C3%A9cnico%20em%20Boquim." target="_blank" rel="noopener">
+        Pedir orçamento no WhatsApp
+      </a>
+    </section>
+
+    <section id="servicos">
+      <h2>Serviços</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Sistema e desempenho</h3>
+          <p>Instalação limpa do Windows 11, drivers, remoção de lentidão e ajustes essenciais de inicialização.</p>
+        </article>
+        <article class="card">
+          <h3>Limpeza e térmica</h3>
+          <p>Remoção de poeira, organização de cabos e troca de pasta térmica para controlar temperaturas.</p>
+        </article>
+        <article class="card">
+          <h3>Upgrades e montagem</h3>
+          <p>Instalação de SSD NVMe/SATA, expansão de memória RAM, montagem de PC e verificação de compatibilidade.</p>
+        </article>
+        <article class="card">
+          <h3>Diagnóstico e apoio</h3>
+          <p>Identificação de falhas de boot, recuperação básica de arquivos (quando viável) e suporte em Office.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="processo">
+      <h2>Como funciona</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>1. Relato rápido</h3>
+          <p>Você envia o modelo do equipamento e o problema pelo WhatsApp.</p>
+        </article>
+        <article class="card">
+          <h3>2. Diagnóstico e valor</h3>
+          <p>Alinhamos o escopo e o orçamento antes de executar qualquer alteração.</p>
+        </article>
+        <article class="card">
+          <h3>3. Teste e entrega</h3>
+          <p>O equipamento volta testado, com orientações claras de uso e cuidado.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Preciso fazer backup antes da formatação?</summary>
+        <p>Sim, sempre que possível. Podemos combinar previamente o que será salvo antes de mexer no disco.</p>
+      </details>
+      <details>
+        <summary>Vocês vendem peças ou eu compro separado?</summary>
+        <p>Posso indicar especificações compatíveis (como SSD, RAM ou fonte) para você comprar ou alinhar a instalação conforme o caso.</p>
+      </details>
+      <details>
+        <summary>Atende fora do centro de Boquim?</summary>
+        <p>Combine pelo WhatsApp a localização e a modalidade (retirada, entrega ou atendimento agendado).</p>
+      </details>
+    </section>
+  </main>
+
+  <footer id="contato" class="container">
+    <div>Cauã Tupinambá — Técnico em Informática • Boquim, SE</div>
+    <div>
+      <a href="https://caua0001q.github.io/projeto-site-escolar/site-jogos/" target="_blank" rel="noopener">Portfólio (Pixel Arena)</a>
+    </div>
+  </footer>
+</body>
+</html>
